@@ -1,0 +1,4 @@
+ServiceName,ServiceURL,DownloadPath
+netlify,glowing-valkyrie-d46432.netlify.app,https://glowing-valkyrie-d46432.netlify.app/testfile10
+fastly,jsdelivr.map.fastly.net,https://fastly.jsdelivr.net/gh/ecstest1/ecstest1.github.io@main/testfile10
+cloudfront,dx5joqdqbcex1.cloudfront.net,https://dx5joqdqbcex1.cloudfront.net/testfile10

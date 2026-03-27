@@ -1,0 +1,24 @@
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.cls
+*.dvi
+*.fdb_latexmk
+*.fls
+.git
+*.lof
+*.lol
+*.lot
+*.log
+! data/*.log
+_minted-ctufit-thesis/
+*.out
+*.pdf
+*.ps
+*.run.xml
+*.synctex.gz
+*.toc
+*~
+*.idea
+*__pycache__*
